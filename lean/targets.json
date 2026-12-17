@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "90f1536a14a1e5c5ff7180739dda56c64708b4c1192053837be683cda0485531",
-      "source": {
-        "revision": "18d00d98495fa1f01bf86e511f79c2174242fd0f",
-        "path": "README.md",
-        "sha256": "ed1e1496a777fa037b7f9bea9cbfcb38bb15dc600230ef039786065c517016a7",
-        "authors": [
-          "Natasha Morrison",
-          "Jonathan A. Noel",
-          "Alex Scott"
-        ],
-        "locator": "Open Problem Garden, node 60002, Question, even cycles",
-        "prior_credit": "Morrison, Noel and Scott ask for the minimum. The double inclusion-exclusion formula is proposed here."
-      },
       "reading": {
         "en": {
           "statement": "For integers $\\ell\\ge2$ and $2\\ell\\le2^d$, prove that $\\operatorname{sat}(Q_d,C_{2\\ell})=R$. Exhibit attainment and prove the lower bound.",
@@ -37,7 +23,45 @@
           "title": "超立方体中偶圈的最小饱和边数",
           "value": "带符号求和的最高位给出每组参数的精确最小值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A square in dimension two requires three retained edges. A host with no forbidden copy must retain every edge.",
+        "correspondence": {
+          "conclusion": "For integers $\\ell\\ge2$ and $2\\ell\\le2^d$, prove that $\\operatorname{sat}(Q_d,C_{2\\ell})=R$. Exhibit attainment and prove the lower bound.",
+          "correspondence": "The two cancellations remove graphs containing a forbidden cycle and graphs that allow another edge. Pair consecutive vertices including the last and first. Injectivity enforces simplicity. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "definitions": "Pair consecutive vertices including the last and first. Injectivity enforces simplicity. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all simple cycles of the specified length in this cube as $\\mathcal C$. Write $N=|E|$, $b=2^N+1$ and $\\mathcal D_U=\\{C\\setminus U:C\\in\\mathcal C,\\ |C\\cap U|\\le1\\}$. Define $Z=\\sum_{U\\subseteq E}(-b)^{|U|}\\sum_{A\\subseteq\\mathcal D_U}(-1)^{|A|}(1+b)^{|(E\\setminus U)\\setminus\\bigcup A|}$ and $R=N-\\lfloor\\log_b |Z|\\rfloor$.",
+          "reviewer": "site-review-mfItgnsPg0Xm9zqEh04hXdwaFit4V77FS7apyghOirk",
+          "scope": "For fixed U the inner inclusion-exclusion sums over retained sets outside U avoiding each trace. Forced edges are present, each free edge gives one plus b and each edge in U is absent and weighs b. Avoiding the traces means the set is free and every edge of U can be added separately without creating a forbidden copy. Summing signs over subsets of these addable edges cancels every free set except the saturated ones. Each survivor contributes b to the power of its number of missing edges. Greedy extension gives a survivor. Their number is smaller than b, so the leading exponent gives the largest number of missing edges. The formula requires no search for an unknown threshold.",
+          "source_statement": "For integers $\\ell\\ge2$ and $2\\ell\\le2^d$, prove that $\\operatorname{sat}(Q_d,C_{2\\ell})=R$. Exhibit attainment and prove the lower bound."
+        },
+        "dependencies": "Finite sets, cardinality and elementary arithmetic. The sum uses signed integers and the integer part of the logarithm in the specified base.",
+        "domains": "Finite binary cubes with ordinary saturation for simple cycles.",
+        "evidence": {
+          "audit_sha256": "99064fcca0212aaa6b96edaedcfa8aeba40b1a65c511ebf91d5ce5eaed1e0923",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9f345310a3d674ebb6e174f4087137421401345abf3198f75edf29ff2c6479cb"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-18d00d98495fa1f01bf86e511f79c2174242fd0f",
+        "reviewer": "site-review-mfItgnsPg0Xm9zqEh04hXdwaFit4V77FS7apyghOirk",
+        "source_sha256": "ed1e1496a777fa037b7f9bea9cbfcb38bb15dc600230ef039786065c517016a7",
+        "target_digest": "90f1536a14a1e5c5ff7180739dda56c64708b4c1192053837be683cda0485531"
+      },
+      "source": {
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Question, even cycles",
+        "path": "README.md",
+        "prior_credit": "Morrison, Noel and Scott ask for the minimum. The double inclusion-exclusion formula is proposed here.",
+        "revision": "18d00d98495fa1f01bf86e511f79c2174242fd0f",
+        "sha256": "ed1e1496a777fa037b7f9bea9cbfcb38bb15dc600230ef039786065c517016a7"
+      },
+      "state": "ready",
+      "target_digest": "90f1536a14a1e5c5ff7180739dda56c64708b4c1192053837be683cda0485531"
     }
   }
 }

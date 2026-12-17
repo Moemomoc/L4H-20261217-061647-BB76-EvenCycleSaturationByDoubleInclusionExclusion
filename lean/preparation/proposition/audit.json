@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "半长二允许维数二，维数一只有两点被排除。",
+      "clause": "length",
+      "conclusion": "每一允许维数与偶数长度都进入精确最小值断言。",
+      "definitions": "用半长的两倍作为循环位置集基数。",
+      "dependencies": "布尔取值有两种，有限函数空间基数给出顶点数。",
+      "hypotheses": "二的宿主维数次幂至少等于圈长，等价于原文对数下界。",
+      "nonvacuity": "维数三时四圈六圈八圈全部在允许范围中。",
+      "quantifiers": "自然数半长至少为二，整圈长度不得超过顶点数。",
+      "scope_and_credit": "所引第四节第六题限制的是整个圈长和宿主维数。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "二维共四个词，每个词有两邻点，共四条边。",
+      "clause": "cube",
+      "conclusion": "过滤后取并得到全部且仅有合法的宿主边。",
+      "definitions": "两词恰有一个坐标相异时取它们的无序对。",
+      "dependencies": "有限函数空间枚举词，有限集取像合并两个方向。",
+      "hypotheses": "边从全部词对产生，既无自环也无平行边。",
+      "nonvacuity": "翻转任意一位产生一个实际的相邻顶点。",
+      "quantifiers": "任意给定的宿主维数决定全部二进制顶点。",
+      "scope_and_credit": "题页采用通常超立方体，坐标定义保留该约定。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "长度四的首尾相接得到四条边，允许宿主另有边。",
+      "clause": "simple",
+      "conclusion": "取得简单圈的完整边集，起点与方向不再影响计数。",
+      "definitions": "后继对长度取余，末位也与首位组成一条边。",
+      "dependencies": "位置上界推出长度为正，余数确为有效下标。",
+      "hypotheses": "所有位置像互异且相邻位置产生的边属于宿主。",
+      "nonvacuity": "二维的四个顶点按单比特变化可排列成一个圈。",
+      "quantifiers": "枚举从指定长度的位置集到全部二进制词的映射。",
+      "scope_and_credit": "保留原页中通常的简单圈，未增加诱导条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "二维唯一四圈有四种三边解，底数十七，和为六十八，答案为三。",
+      "clause": "minimum",
+      "conclusion": "剩余各项为底数的缺边数次幂，最高次数对应最少保留边数。",
+      "definitions": "内层删去碰到指定缺边至多一次的各禁图的迹，外层对指定缺边集容斥。",
+      "dependencies": "解的总数至多为二的边数次幂，小于底数，取整数对数不会进位。",
+      "hypotheses": "对固定无禁图边集，可单独安全补入的缺边任取子集，符号和仅在空族时为一。",
+      "nonvacuity": "所有禁图含边，空图可贪心加边至极大，故总和严格为正。",
+      "quantifiers": "最小值要求存在一个见证，并与每个饱和边集比较。",
+      "scope_and_credit": "页面问最小边数，二重有限和由投稿提出，原论文没有此计算式。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9f345310a3d674ebb6e174f4087137421401345abf3198f75edf29ff2c6479cb",
+  "repository": "lean4human/L4H-20261217-061647-BB76-EvenCycleSaturationByDoubleInclusionExclusion",
+  "reviewer_operation": "site-review-mfItgnsPg0Xm9zqEh04hXdwaFit4V77FS7apyghOirk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对原页首问及所引论文第四节第六题。模后继与单射遍历给定长度简单圈，所有顶点固定。内外两层抵消只留下极大无禁圈边集的缺边生成函数，底数排除进位，最小值有独立表达式。",
+  "source_digest": "ed1e1496a777fa037b7f9bea9cbfcb38bb15dc600230ef039786065c517016a7",
+  "target_id": "proposition"
+}
