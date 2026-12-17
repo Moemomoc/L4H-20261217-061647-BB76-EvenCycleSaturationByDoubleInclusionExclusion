@@ -1,0 +1,21 @@
+# Lean4Human publication
+
+**Status: preparing**
+
+The portal freezes the statement below and registers the exact [Lean target](../../targets/proposition/Target.lean). The [Mathesis worksheet](../../PROPOSITION.md) describes source review and admission.
+
+## Title
+
+    Minimum saturation for even cycles in a cube
+
+## Original statement
+
+    For integers $\ell\ge2$ and $2\ell\le2^d$, prove that $\operatorname{sat}(Q_d,C_{2\ell})=R$. Exhibit attainment and prove the lower bound.
+
+## Source or original work
+
+    Morrison, Noel and Scott ask for the minimum. The double inclusion-exclusion formula is proposed here.
+
+## Definitions and assumptions
+
+    For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all simple cycles of the specified length in this cube as $\mathcal C$. Write $N=|E|$, $b=2^N+1$ and $\mathcal D_U=\{C\setminus U:C\in\mathcal C,\ |C\cap U|\le1\}$. Define $Z=\sum_{U\subseteq E}(-b)^{|U|}\sum_{A\subseteq\mathcal D_U}(-1)^{|A|}(1+b)^{|(E\setminus U)\setminus\bigcup A|}$ and $R=N-\lfloor\log_b |Z|\rfloor$.
