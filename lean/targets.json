@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB76-EvenCycleSaturationByDoubleInclusionExclusion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "90f1536a14a1e5c5ff7180739dda56c64708b4c1192053837be683cda0485531",
+      "source": {
+        "revision": "18d00d98495fa1f01bf86e511f79c2174242fd0f",
+        "path": "README.md",
+        "sha256": "ed1e1496a777fa037b7f9bea9cbfcb38bb15dc600230ef039786065c517016a7",
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Question, even cycles",
+        "prior_credit": "Morrison, Noel and Scott ask for the minimum. The double inclusion-exclusion formula is proposed here."
+      },
+      "reading": {
+        "en": {
+          "statement": "For integers $\\ell\\ge2$ and $2\\ell\\le2^d$, prove that $\\operatorname{sat}(Q_d,C_{2\\ell})=R$. Exhibit attainment and prove the lower bound.",
+          "title": "Minimum saturation for even cycles in a cube",
+          "value": "The leading digit of a signed sum gives the exact minimum for each pair of parameters."
+        },
+        "zh": {
+          "statement": "对整数 $\\ell\\ge2$、$2\\ell\\le2^d$，证明 $\\operatorname{sat}(Q_d,C_{2\\ell})=R$，包括构造见证和证明下界。",
+          "title": "超立方体中偶圈的最小饱和边数",
+          "value": "带符号求和的最高位给出每组参数的精确最小值。"
+        }
+      }
+    }
+  }
 }
